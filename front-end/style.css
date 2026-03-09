@@ -1,0 +1,49 @@
+.low{
+color:green;
+}
+
+.medium{
+color:orange;
+}
+
+.high{
+color:red;
+}
+
+.logout{
+background-color: rgb(0, 0, 0);
+color: aliceblue;
+border: none;
+padding: 1rem 2rem;
+border-radius: 2rem;
+}
+
+.logout:hover{
+background-color: red;
+}
+
+
+.login{
+background-color: rgb(4, 110, 186);
+color: aliceblue;
+border: none;
+padding: 0.5rem 1rem;
+border-radius: 2rem;
+}
+
+.login:hover{
+background-color: red;
+}
+
+
+.signup{
+background-color: rgb(4, 186, 28);
+color: aliceblue;
+border: none;
+padding: 0.5rem 1rem;
+border-radius: 2rem;
+}
+
+.signup:hover{
+background-color: rgb(14, 88, 85);
+}
