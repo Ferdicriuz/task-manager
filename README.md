@@ -13,9 +13,8 @@ Users can:
 * Update or delete tasks
 * Log out of the system
 
----
 
-# 🏗️ Tech Stack
+# Tech Stack
 
 ### Frontend
 
@@ -33,18 +32,28 @@ Users can:
 
 * JSON File Storage (`users.json`, `tasks.json`)
 
----
 
-# 📂 Project Structure
+# Project Structure
 
-```
 task-manager-app
 │
 ├── backend
+│   ├── data
+│   │   ├── users.json
+│   │   └── tasks.json
+│   │
+│   ├── routes
+│   │   ├── authRoutes.js
+│   │   └── taskRoutes.js
+│   │
+│   ├── middleware
+│   │   └── authMiddleware.js
+│   │
+│   ├── utils
+│   │   └── fileHandler.js
+│   │
 │   ├── server.js
-│   ├── package.json
-│   ├── users.json
-│   └── tasks.json
+│   └── package.json
 │
 ├── frontend
 │   ├── index.html
@@ -53,20 +62,14 @@ task-manager-app
 │   └── style.css
 │
 └── README.md
-```
 
----
 
-# ⚙️ Installation & Setup
+# Installation & Setup
 
 ## 1️⃣ Clone the Repository
-
-```bash
 git clone https://github.com/ferdicriuz/task-manager-app.git
 cd task-manager-app
-```
 
----
 
 ## 2️⃣ Install Backend Dependencies
 
@@ -111,7 +114,7 @@ index.html → Open with Live Server
 
 ---
 
-# 🔐 Authentication System
+# Authentication System
 
 This project uses **Session-Based Authentication**.
 
@@ -148,7 +151,7 @@ Flow:
 
 ---
 
-# 📝 Task Features
+# Task Features
 
 Each task includes:
 
@@ -168,7 +171,7 @@ Tasks are displayed dynamically on the **dashboard page**.
 
 ---
 
-# 💾 Data Storage
+# Data Storage
 
 Instead of using a database, this project uses **JSON file storage**.
 
@@ -193,7 +196,7 @@ Limitations:
 
 ---
 
-# 🖥️ Application Flow
+# Application Flow
 
 ```
 User
